@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#172944">
+<title>A Birthday Surprise for Promila</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Noto+Serif+Bengali:wght@400;500;600&family=Playfair+Display:wght@400;500&display=swap');
+:root{--night:#172944;--blue:#7896b9;--ink:#182b4b;--paper:#fbf8f1;--mist:#edf1f5}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#f7f5f1;color:var(--ink);font-family:'Noto Serif Bengali',serif}
+nav{height:58px;position:absolute;z-index:5;top:0;left:0;right:0;display:flex;align-items:center;justify-content:space-between;padding:0 4%;color:#f8f4ec;background:linear-gradient(#101e35a8,transparent);font:14px 'Playfair Display',serif}
+.brand{font-size:17px;letter-spacing:.3px}.brand span{font-size:24px;margin-right:9px}.navlinks{display:flex;gap:34px}.navlinks a{color:inherit;text-decoration:none;padding:8px 0;border-bottom:1px solid transparent}.navlinks a:hover{border-color:#fff}
+.hero{min-height:560px;position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:80px 6% 54px;color:#fff;background:radial-gradient(ellipse at 22% 72%,#8da6c2 0,transparent 34%),radial-gradient(ellipse at 68% 12%,#7088a5 0,transparent 33%),linear-gradient(110deg,#182943,#263d5c 54%,#172944)}
+.hero:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 13%,#d8e2ed08 13.3% 13.7%,transparent 14% 25%);opacity:.8}
+.hero:after{content:"✦      ·       ✧       ·       ✦";position:absolute;right:6%;top:20%;color:#e8eef5;font-size:17px;letter-spacing:15px;text-shadow:0 0 15px white;opacity:.85}
+.hero-art{height:390px;position:relative;display:flex;align-items:center;justify-content:center}
+.glow{position:absolute;width:370px;height:370px;border-radius:50%;background:radial-gradient(circle,#d7e5f388,transparent 68%);filter:blur(12px)}
+.bouquet{position:relative;width:min(100%,440px);height:360px;filter:drop-shadow(0 18px 22px #07132688)}
+.bouquet svg{width:100%;height:100%;overflow:visible}
+.hero-copy{position:relative;z-index:2;text-align:center;max-width:520px;margin:auto}
+.eyebrow{font:12px 'Playfair Display',serif;letter-spacing:4px;text-transform:uppercase;color:#d8e3ef}
+.hero h1{font:clamp(45px,6vw,78px) 'Great Vibes',cursive;font-weight:400;line-height:1.1;margin:18px 0 0}
+.hero h2{font:clamp(45px,5.7vw,68px) 'Playfair Display',serif;font-weight:400;margin:0 0 20px}
+.heartline{color:#f4e9e4;font-size:19px;margin:4px 0 12px}
+.hero p{font-size:16px;line-height:1.9;color:#e9edf3;margin:0}
+.cta{display:inline-block;margin-top:22px;padding:11px 25px;border:1px solid #e8edf4;border-radius:30px;color:#fff;text-decoration:none;font:14px 'Playfair Display',serif;transition:.2s}.cta:hover{background:#fff;color:#1b2d49}
+.spark{position:absolute;color:#f7e7c6;text-shadow:0 0 12px #ffe4ae;animation:glimmer 2.5s infinite alternate}.s1{left:8%;top:17%}.s2{left:46%;top:8%;font-size:22px}.s3{left:49%;bottom:18%}.s4{right:7%;bottom:25%}
+@keyframes glimmer{to{opacity:.35;transform:scale(.8)}}
+.journey{padding:38px 6% 48px;text-align:center;position:relative;overflow:hidden;background:linear-gradient(180deg,#fdfcf9,#edf1f5)}
+.journey:before,.journey:after{content:"✿";position:absolute;color:#91a9c3;font-size:90px;opacity:.18;top:38%}.journey:before{left:-15px}.journey:after{right:-15px}
+.section-icon{font-size:24px;color:#263d60}.journey h2{font:38px 'Great Vibes',cursive;color:#1c3152;margin:0 0 5px}
+.rule{display:flex;align-items:center;justify-content:center;gap:16px}.rule:before,.rule:after{content:"";height:1px;width:110px;background:#9eacc0}
+.journey .intro{font-size:14px;color:#596a80;margin:0 0 28px}
+.year-cards{display:flex;justify-content:center;gap:34px;flex-wrap:wrap;max-width:790px;margin:auto;position:relative}
+.year-card{width:min(310px,100%);height:170px;position:relative;display:flex;flex-direction:column;justify-content:center;align-items:center;background:linear-gradient(145deg,#fff,#e5ebf2);border:1px solid #cbd6e2;box-shadow:0 12px 25px #22395820;transform:rotate(-2deg);border-radius:3px}
+.year-card:nth-child(2){transform:rotate(2deg);background:linear-gradient(145deg,#fdfcf9,#dce6f1)}
+.year-card:before{content:"";position:absolute;top:-9px;width:68px;height:20px;background:#9fb2c9a8;transform:rotate(-5deg)}
+.year-card .year{font:60px 'Playfair Display',serif;color:#263f62;letter-spacing:2px}
+.year-card .caption{font:12px 'Playfair Display',serif;letter-spacing:3px;text-transform:uppercase;color:#71839a;margin-top:7px}
+.letter-section{padding:28px 6% 34px;background:linear-gradient(135deg,#eef2f6,#f8f5ee)}
+.letter{max-width:1050px;margin:auto;position:relative;padding:36px clamp(26px,8vw,100px) 30px;background:linear-gradient(120deg,#fffdf8,#f7f2e9);border:1px solid #e5dfd3;border-radius:18px;box-shadow:0 12px 28px #182b4918;overflow:hidden}
+.letter:before{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;background:linear-gradient(90deg,#91a8c4,#dce5ef)}
+.letter:after{content:"❀";position:absolute;right:25px;bottom:8px;font-size:105px;color:#8da8c488;transform:rotate(-18deg);pointer-events:none}
+.letter h2{text-align:center;font:36px 'Great Vibes',cursive;color:#1b3153;margin:0 0 22px}
+.letter .letter-body{max-width:760px;position:relative;z-index:1}
+.letter p{font-size:15.5px;line-height:2.05;margin:0 0 12px;color:#26364e}
+.letter .sign{text-align:right;margin:18px 10px 0 0;font-size:21px;color:#304d72;font-style:italic}
+.final{min-height:300px;position:relative;overflow:hidden;text-align:center;padding:62px 20px 55px;color:#f6f4ef;background:radial-gradient(ellipse at 50% 100%,#627d9e 0,transparent 55%),linear-gradient(160deg,#14243d,#2c4667 65%,#14243d)}
+.final:before{content:"☾";position:absolute;left:11%;top:15px;font-size:82px;color:#e8edf4;text-shadow:0 0 25px #dce7f7}
+.final:after{content:"✦      ·        ✧       ·       ✦";position:absolute;right:3%;top:28%;letter-spacing:12px;color:#dce6f1}
+.final h2{font:clamp(39px,6vw,62px) 'Great Vibes',cursive;font-weight:400;margin:7px 0 12px}
+.final p{font-size:15px;line-height:2;max-width:650px;margin:0 auto;color:#e4eaf1}
+.final .small{margin-top:25px;font:12px 'Playfair Display',serif;letter-spacing:4px;color:#d8e2ed}
+footer{text-align:center;padding:14px;background:#f8f5ef;color:#8290a1;font:11px 'Playfair Display',serif;letter-spacing:1px}
+@media(max-width:760px){nav{height:52px;padding:0 18px}.brand{font-size:14px}.navlinks{gap:13px;font-size:11px}.hero{grid-template-columns:1fr;padding:72px 20px 30px;min-height:auto}.hero-copy{order:1}.hero-art{order:2;height:225px}.bouquet{height:220px;width:300px}.glow{width:250px;height:250px}.hero h1{font-size:54px}.hero h2{font-size:49px}.hero p{font-size:14px}.journey{padding:32px 18px 40px}.journey h2{font-size:34px}.year-cards{gap:24px}.year-card{height:145px;width:min(290px,90%)}.year-card .year{font-size:51px}.letter-section{padding:22px 12px}.letter{padding:30px 25px 25px 32px}.letter h2{font-size:32px}.letter p{font-size:14px;line-height:2}.letter:after{font-size:65px;right:10px}.final{min-height:280px;padding-top:65px}.final:before{left:5%;font-size:65px}.final:after{letter-spacing:5px;font-size:12px}}
+</style>
+</head>
+<body>
+<nav><div class="brand"><span>❀</span>A Birthday Surprise</div><div class="navlinks"><a href="#home">Home</a><a href="#chapters">Our Story</a><a href="#letter">A Letter</a><a href="#surprise">Surprise</a></div></nav>
+<header class="hero" id="home">
+ <span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span><span class="spark s4">✧</span>
+ <div class="hero-art"><div class="glow"></div>
+  <div class="bouquet" aria-label="নীল ও সাদা ফুলের সাজ">
+   <svg viewBox="0 0 440 360" xmlns="http://www.w3.org/2000/svg">
+    <defs><linearGradient id="wrap" x2="1" y2="1"><stop stop-color="#f4f0e8"/><stop offset="1" stop-color="#9eafc3"/></linearGradient><radialGradient id="rose"><stop stop-color="#dce7f4"/><stop offset=".65" stop-color="#7896b9"/><stop offset="1" stop-color="#435f83"/></radialGradient></defs>
+    <path d="M65 145 Q180 190 370 135 L300 350 Q210 320 125 350Z" fill="url(#wrap)" opacity=".92"/>
+    <path d="M90 155 Q210 215 360 145" fill="none" stroke="#dce4ee" stroke-width="8"/>
+    <path d="M120 185 Q200 235 330 175 L260 340" fill="none" stroke="#7188a5" stroke-width="3" opacity=".6"/>
+    <g stroke="#55785f" stroke-width="3" fill="none"><path d="M215 260 Q180 150 95 50"/><path d="M220 260 Q240 135 300 35"/><path d="M210 260 Q135 170 35 125"/><path d="M225 260 Q300 170 395 100"/><path d="M220 260 Q205 130 190 20"/></g>
+    <g fill="#91a98e"><path d="M150 170q-45-50-66-12 26 32 66 12M270 170q32-55 65-25-12 35-65 25M190 130q-42-48-63-20 21 35 63 20M290 120q28-48 55-20-13 32-55 20"/></g>
+    <g transform="translate(225 95)"><circle r="55" fill="url(#rose)"/><g fill="#a9bed7"><ellipse rx="20" ry="43" transform="rotate(0)"/><ellipse rx="20" ry="43" transform="rotate(60)"/><ellipse rx="20" ry="43" transform="rotate(120)"/></g><circle r="17" fill="#526f94"/></g>
+    <g fill="#fff" stroke="#c7d5e5" stroke-width="1.5">
+     <g transform="translate(105 80)"><circle r="8"/><g><ellipse cy="-12" rx="7" ry="12"/><ellipse cy="-12" rx="7" ry="12" transform="rotate(72)"/><ellipse cy="-12" rx="7" ry="12" transform="rotate(144)"/><ellipse cy="-12" rx="7" ry="12" transform="rotate(216)"/><ellipse cy="-12" rx="7" ry="12" transform="rotate(288)"/></g><circle r="4" fill="#d9c99c"/></g>
+     <g transform="translate(315 65) scale(.8)"><circle r="8"/><g><ellipse cy="-12" rx="7" ry="12"/><ellipse cy="-12" rx="7" ry="12" transform="rotate(72)"/><ellipse cy="-12" rx="7" ry="12" transform="rotate(144)"/><ellipse cy="-12" rx="7" ry="12" transform="rotate(216)"/><ellipse cy="-12" rx="7" ry="12" transform="rotate(288)"/></g><circle r="4" fill="#d9c99c"/></g>
+     <g transform="translate(55 130) scale(.65)"><circle r="8"/><g><ellipse cy="-12" rx="7" ry="12"/><ellipse cy="-12" rx="7" ry="12" transform="rotate(72)"/><ellipse cy="-12" rx="7" ry="12" transform="rotate(144)"/><ellipse cy="-12" rx="7" ry="12" transform="rotate(216)"/><ellipse cy="-12" rx="7" ry="12" transform="rotate(288)"/></g><circle r="4" fill="#d9c99c"/></g>
+     <g transform="translate(365 130) scale(.7)"><circle r="8"/><g><ellipse cy="-12" rx="7" ry="12"/><ellipse cy="-12" rx="7" ry="12" transform="rotate(72)"/><ellipse cy="-12" rx="7" ry="12" transform="rotate(144)"/><ellipse cy="-12" rx="7" ry="12" transform="rotate(216)"/><ellipse cy="-12" rx="7" ry="12" transform="rotate(288)"/></g><circle r="4" fill="#d9c99c"/></g>
+    </g>
+    <path d="M150 275 Q220 310 290 275 Q270 330 220 330 Q170 330 150 275" fill="#536f91"/><path d="M220 290 Q190 320 160 290 Q180 340 220 320 Q260 340 280 290 Q250 320 220 290" fill="#8299b5"/>
+   </svg>
+  </div>
+ </div>
+ <div class="hero-copy"><div class="eyebrow">A little celebration</div><h1>Happy Birthday</h1><h2>Promila</h2><div class="heartline">— ♡ —</div><p>তোমার জীবনের নতুন অধ্যায় ভরে উঠুক সুখ, সাফল্য আর অসংখ্য সুন্দর মুহূর্তে।<br>সবসময় ভালো থেকো। ♡</p><a class="cta" href="#chapters">Explore Your Surprise&nbsp; ›</a></div>
+</header>
+<section class="journey" id="chapters"><div class="section-icon">♧</div><div class="rule"><h2>A Little Journey</h2></div><p class="intro">দুটি সুন্দর বছর, আর সামনে অপেক্ষা করছে আরও অনেক স্মৃতি... ♡</p><div class="year-cards"><article class="year-card"><div class="year">2025</div><div class="caption">The Beginning</div></article><article class="year-card"><div class="year">2026</div><div class="caption">Another Chapter</div></article></div></section>
+<section class="letter-section" id="letter"><article class="letter"><h2>একটি ছোট্ট চিঠি ♡</h2><div class="letter-body">
+<p>প্রিয় Promila, ♡</p>
+<p>আজকের দিনটা তোমার জন্য একটু বেশি বিশেষ। তাই তোমাকে কিছু কথা বলতে চাই।</p>
+<p>জীবনে অনেক মানুষের সঙ্গে পরিচয় হয়, কিন্তু সবার সঙ্গে সুন্দর কিছু স্মৃতি তৈরি হয় না। আমরা হয়তো খুব অল্প সময় একসঙ্গে কাটিয়েছি, কিন্তু এই অল্প সময়ের মধ্যেই তোমার সঙ্গেই সবচেয়ে বেশি কথা বলা হয়েছে। ২০২৫ থেকে ২০২৬—সময়টা হয়তো খুব বেশি দীর্ঘ নয়, কিন্তু এর মধ্যে জমে থাকা ছোট ছোট মুহূর্তগুলো আমার কাছে মূল্যবান।</p>
+<p>তোমার জীবনের নতুন বছরটা হোক নতুন সম্ভাবনা, সুন্দর অভিজ্ঞতা আর আনন্দের মুহূর্তে ভরা। তোমার প্রতিটি স্বপ্ন পূরণের পথে এগিয়ে যাও, নিজের মতো করে ভালো থেকো এবং জীবনের ছোট ছোট আনন্দগুলো উপভোগ করতে ভুলো না।</p>
+<p>সবসময় মনে রেখো, জীবনের সবচেয়ে সুন্দর বিষয়গুলো অনেক সময় খুব সাধারণ মুহূর্তের মধ্যেই লুকিয়ে থাকে। তোমার আগামী দিনগুলোতেও এমন অনেক সুন্দর মুহূর্ত জমা হোক।</p>
+<p>আর হ্যাঁ, একটা কথা মনে রেখো—আমি সবসময় তোমার সাথেই আছি। ❤️</p>
+<p>জন্মদিনের অনেক অনেক শুভেচ্ছা। তোমার জন্য রইল একরাশ শুভকামনা। 🌷</p>
+<p class="sign">— Maya</p></div></article></section>
+<section class="final" id="surprise"><div class="eyebrow">A wish for your year ahead</div><h2>Happy Birthday, Promila ♡</h2><p>জীবন তোমার প্রতি সদয় হোক, তোমার স্বপ্নগুলো একে একে পূরণ হোক, আর সামনের দিনগুলো ভরে উঠুক সুন্দর সব সম্ভাবনায়।</p><div class="small">ALWAYS STAY HAPPY...</div></section>
+<footer>Made with warm wishes · For Promila</footer>
+</body></html>
